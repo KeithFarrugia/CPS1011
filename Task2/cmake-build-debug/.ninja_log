@@ -1,0 +1,23 @@
+# ninja log v5
+2	156	6947387715229465	CMakeFiles/libraryB.dir/PartB/libraryB.c.obj	1ffde4d7a5aa6140
+13	207	6947319403865293	CMakeFiles/mainA.dir/PartA/libraryA.c.obj	9c6e49a1bdbd4d4b
+1	355	6938603668123321	CMakeFiles/main.c.dir/mainA.c.obj	e4d1e7dd5fe7554e
+10	362	6938603668133317	CMakeFiles/main.c.dir/libraryA.c.obj	22ea39dd6250c08e
+3	120	6955821188073709	CMakeFiles/mainA.dir/PartA/mainA.c.obj	ebd07220031918cc
+0	301	6938599748083987	CMakeFiles/mainA.dir/mainA.c.obj	15dc5bbb05eadf75
+122	351	6955821190252455	mainA.exe	470c3749af5b13fa
+1	197	6938600556572750	CMakeFiles/mainA.c.dir/mainA.c.obj	a2cc589a90db6f92
+15	315	6938599748283876	CMakeFiles/mainA.dir/libraryA.c.obj	e88ba05389603271
+11	206	6938600556712683	CMakeFiles/mainA.c.dir/libraryA.c.obj	bb344c8d0a452f17
+3	146	6939634212496645	CMakeFiles/main.dir/mainA.c.obj	abc2d24d8533ab69
+3	114	6939634311001464	CMakeFiles/main.dir/libraryA.c.obj	b84c33e5aa174ce7
+115	252	6939634312300696	main.exe	b98483fde9d14499
+4	323	6958704499917433	CMakeFiles/mainB.dir/PartB/mainB.c.obj	7a786a25e8342089
+4	121	6947386792320467	CMakeFiles/mainB.dir/PartB/libraryB.c.obj	7743a70a3057bf8f
+126	305	6955819890018453	mainC.exe	6d42e99866635f7b
+324	740	6958704504019546	mainB.exe	1c662413cc92eb2e
+3	131	6951460099282471	CMakeFiles/mainC.dir/PartB/mainB.c.obj	b5e6750b8de80ec0
+9	163	6947387715249475	CMakeFiles/mainC.dir/PartB/libraryB.c.obj	d0794898106d5601
+157	314	6947387716718763	liblibraryB.dll	d9937605260d1289
+157	314	6947387716718763	liblibraryB.dll.a	d9937605260d1289
+3	125	6955819888309639	CMakeFiles/mainC.dir/mainC.c.obj	334687ec80f78479

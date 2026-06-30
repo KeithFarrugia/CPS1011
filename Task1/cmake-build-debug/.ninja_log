@@ -1,0 +1,8 @@
+# ninja log v5
+356	570	6947360786554524	main.c.exe	584ad0652c99829f
+3	355	6947360784335107	CMakeFiles/main.c.dir/main.c.obj	1c14d18d2b3e45a1
+1	267	6909935350689716	CMakeFiles/CPS1011_Project.dir/main.c.obj	448c718739e66b32
+20	466	6946606358231811	CMakeFiles/main.c.dir/Matrices.c.obj	3c04a519a6ff6528
+10	264	6947356530418005	CMakeFiles/main.c.dir/Utility.c.obj	65b12d54131cb6dc
+9	356	6947360784365091	CMakeFiles/main.c.dir/Palindrome.c.obj	49b3b3540cc3a171
+19	250	6947356530158202	CMakeFiles/main.c.dir/Menus.c.obj	4d0ce90ef3137b39

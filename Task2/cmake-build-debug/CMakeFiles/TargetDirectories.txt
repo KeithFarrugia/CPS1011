@@ -1,0 +1,7 @@
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/mainA.dir
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/mainB.dir
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/libraryA.dir
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/libraryB.dir
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/mainC.dir
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/keith/CLionProjects/CPS1011_Project/Task2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
